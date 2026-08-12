@@ -60,7 +60,7 @@ const initialBooks = [
     status: BOOK_STATUS.READ,
     pages: 310,
     currentPage: 310,
-    image: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM4Sohq1kyptvgHcZwGXqqtneewc9lr1rJeOGhMg4DuA&s",
   },
   {
     id: "6",
